@@ -6,4 +6,4 @@
 
 - **Typora**
 - step1：版本安装：[GitHub - wyf9661/typora-free: typora-0.11.18 (last free version)](https://github.com/wyf9661/typora-free?tab=readme-ov-file)
-- step2：注册表修改：[Typora 最后免费版本也不能用了?简单一招搞定 | 小牛呼噜噜](
+- step2：注册表修改：[Typora 最后免费版本也不能用了?简单一招搞定 | 小牛呼噜噜](https://xiaoniuhululu.com/2022-07-28_Typora_isExpired_deal/)
